@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://blh1uw32ee7em"]
+
+[ext_resource type="Script" uid="uid://hcm2gxkpab78" path="res://scripts/UI/CardView.gd" id="1_8v54m"]
+[ext_resource type="Texture2D" uid="uid://homsc0qm75sx" path="res://image/Card.png" id="2_anyit"]
+
+[node name="CardView" type="PanelContainer"]
+offset_right = 118.0
+offset_bottom = 179.0
+script = ExtResource("1_8v54m")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 2
+
+[node name="Art" type="TextureRect" parent="MarginContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("2_anyit")
